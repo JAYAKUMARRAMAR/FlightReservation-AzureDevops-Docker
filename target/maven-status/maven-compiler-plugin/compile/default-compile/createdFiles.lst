@@ -1,0 +1,14 @@
+com\jaya\flightreserv\flightreservation\entities\Reservation.class
+com\jaya\flightreserv\flightreservation\entities\Flight.class
+com\jaya\flightreserv\flightreservation\controllers\ReservationController.class
+com\jaya\flightreserv\flightreservation\repos\ReservationRepository.class
+com\jaya\flightreserv\flightreservation\services\ReservationService.class
+com\jaya\flightreserv\flightreservation\repos\PassengerRepository.class
+com\jaya\flightreserv\flightreservation\FlightreservationApplication.class
+com\jaya\flightreserv\flightreservation\repos\FlightRepository.class
+com\jaya\flightreserv\flightreservation\dtos\ReservationUpdateRequest.class
+com\jaya\flightreserv\flightreservation\controllers\FlightController.class
+com\jaya\flightreserv\flightreservation\entities\Passenger.class
+com\jaya\flightreserv\flightreservation\controllers\ReservationRestController.class
+com\jaya\flightreserv\flightreservation\services\ReservationServiceImpl.class
+com\jaya\flightreserv\flightreservation\dtos\ReservationRequest.class

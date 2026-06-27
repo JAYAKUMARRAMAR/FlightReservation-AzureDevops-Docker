@@ -1,0 +1,5 @@
+# Created at 2026-06-27T20:26:29.873
+Boot Manifest-JAR contains absolute paths in classpath 'D:\1AI\AI\Udemy\Devops\FlightReservation+AzureDevops+Docker\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
